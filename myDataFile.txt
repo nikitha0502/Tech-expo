@@ -1,0 +1,11 @@
+http://localhost/prjct/teacher1.html
+http://localhost/prjct/teacher2.html
+http://localhost/prjct/teacher3.html
+http://localhost/prjct/teacher4.html
+http://localhost/prjct/student1.html
+http://localhost/prjct/student2.html
+http://localhost/prjct/student3.html
+http://localhost/prjct/student4.html
+http://localhost/prjct/MRDsir.html
+http://localhost/prjct/principal.html
+http://localhost/prjct/director.html
